@@ -1,0 +1,250 @@
+input{
+    height:50px;
+    width:40vw;
+    border-radius: 50px;
+}
+
+.container{
+    margin-left:50px;
+    width: 90vw;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+.content {
+    border: 2px solid rgb(66, 66, 66);
+    border-radius: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding:20px;
+    width:60vw;
+    display: flex;
+    margin-top:50px;
+    align-items: center; /* căn giữa theo chiều dọc */
+    gap: 20px; /* khoảng cách giữa ảnh và text */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.content:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+}
+html, body {
+    height:1000px;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(245, 245, 248);
+}
+.background{
+    filter: blur(8px);
+}
+
+button{
+    width:120px;
+    margin-top: 0px;
+    height:30px;
+
+    border-radius: 50px;
+    background-color: aliceblue;
+
+}
+.content img{
+    border-radius: 10px;
+    height:450px;
+    width:450px;
+    object-fit: cover;
+}
+
+.content h1{
+    font-family: 'Yu Gothic', 'Meiryo', 'Noto Sans JP', sans-serif;
+}
+.content h3{
+    font-family: 'Yu Gothic', 'Meiryo', 'Noto Sans JP', sans-serif;
+}
+.block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+form{
+    margin-left: 50px
+}
+button:hover{
+    width:120px;
+    margin-top: 0px;
+    height:30px;
+  
+    border-radius: 50px;
+    background-color: rgb(189, 194, 199);
+
+}
+.menu a{
+    font-weight: 10px;
+    font-family: Helvetica, sans-serif;
+    font-size: 15px;
+    color:rgb(255, 255, 255);
+    text-align: center;
+    justify-items: center;
+    align-items: center;
+    text-decoration: none;
+}
+.menu ul li {
+    display: flex;
+    align-items: center;
+}
+.menu ul li i {
+    font-size: 18px; 
+    position: relative;
+    top: 5px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    margin-top: 10px;
+    text-align: left;
+    font-size: 30px;
+}
+
+.menu li{
+    width:25vw;
+    height:50px;
+    display: flex;
+        
+    background-color: rgb(0, 0, 0);
+
+    justify-content: center;
+
+}
+.menu li:hover{
+    background-color: rgb(255, 255, 255);
+    a{
+    color:black
+}
+
+}
+.menu ul {
+    right:0;
+    width: 100vw;
+    display: flex;
+justify-content: center;
+    align-items: center;
+list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.header{
+    top:0;
+    background-image: url(https://media.vov.vn/sites/default/files/styles/large/public/2024-03/1614px-kodaki_fuji_frm_shojinko_refurb.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center 30%;
+    height:150px;
+    width:100vw;
+    display: flex;
+    justify-items: center;
+    
+    
+}
+.header i{
+    font-size: 100px;
+    padding-left: 1vw;
+  
+    padding-top: 20px
+    
+}
+.header h2{
+    padding-top: 50px;
+    padding-left: 1vw;
+    font-size: 20px;
+    font-family:Arial, Helvetica, sans-serif
+
+}
+
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-top: 1300px;
+    top:0;
+    background-color: rgb(0, 0, 0);
+    height:13vw;
+    width:100vw;
+   
+}
+
+.footer h2{
+    font-size: 20px;
+
+
+    color: rgb(255, 255, 255)
+
+   
+}
+
+.footer h4{
+
+    color: rgb(255, 255, 255)
+
+   
+}
+
+.footer a{
+
+    color: rgb(255, 255, 255)
+
+   
+}
+
+.footerparagraph{
+    margin-right:100px;
+
+}
+.wrapper {
+    flex: 1;
+}
+
+.main {
+    display: flex;
+    justify-content: flex-end; /* moves h1 to the right */
+    padding-right: 200px; /* optional spacing from edge */
+}
+
+.main h1{
+    font-size: 60px;
+    
+}
+.main img{
+    border-radius: 50px;
+    width: 40vw;
+
+}
+.textflow {
+    opacity: 0;
+    transform: translateX(40px);
+    animation: fade 2s ease-out forwards;
+  }
+  
+  @keyframes fade {
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+.content h1{
+    font-size: 20px;
+}
+.content h3{
+    font-size: 14px;
+}
+img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3); /* bottom shadow */
+}

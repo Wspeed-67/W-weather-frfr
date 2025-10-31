@@ -1,0 +1,196 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(https://media.istockphoto.com/id/538599228/photo/sky.jpg?s=612x612&w=0&k=20&c=7M0lCX1S9C9KMBVIYHUGw9CyfsTpxQQ6IoM8YCORgDg=);
+    background-size: cover;
+    text-align: center;
+    font-family: 'Noto Sans JP', sans-serif;
+}
+
+/* Header */
+.header {
+    top: 0;
+    background-image: url(https://media.vov.vn/sites/default/files/styles/large/public/2024-03/1614px-kodaki_fuji_frm_shojinko_refurb.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center 30%;
+    height: 150px;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+}
+
+.header i {
+    font-size: 100px;
+    padding-left: 1vw;
+    padding-top: 20px;
+}
+
+.header h2 {
+    padding-top: 50px;
+    padding-left: 1vw;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Menu */
+.menu ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+    width: 100vw;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li {
+    width: 25vw;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+.menu li:hover {
+    background-color: white;
+}
+
+.menu li:hover a {
+    color: black;
+}
+
+.menu a {
+    font-family: Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: normal;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+}
+
+.menu ul li i {
+    font-size: 18px;
+    position: relative;
+    top: 5px;
+}
+
+/* Container & Content Layout */
+.container {
+    margin: 50px auto;
+    width: 90vw;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(253, 253, 243);
+    border: 5px solid black;
+    border-radius: 50px;
+    padding: 40px;
+}
+
+.content {
+    padding: 20px;
+}
+
+.content h1 {
+    font-size: 20px;
+    font-family: 'Yu Gothic', 'Meiryo', 'Noto Sans JP', sans-serif;
+    text-shadow: 2px 2px 2px rgb(134, 127, 127);
+}
+
+/* Form Styling */
+form {
+    margin-left: 50px;
+}
+
+.block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    height: 50px;
+    width: 40vw;
+    border-radius: 50px;
+    border: 1px solid #ccc;
+    padding-left: 15px;
+    font-size: 16px;
+}
+
+/* Button */
+button {
+    width: 20vw;
+    margin-top: 50px;
+    height: 50px;
+    border-radius: 50px;
+    background-color: aliceblue;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover {
+    background-color: rgb(189, 194, 199);
+}
+
+/* Image Styling */
+img {
+    border-radius: 50px;
+    width: 70vw;
+}
+
+/* Footer */
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 300px;
+    background-color: black;
+    height: 13vw;
+    width: 100vw;
+}
+
+.footer h2,
+.footer h4,
+.footer a {
+    color: white;
+}
+
+.footerparagraph {
+    margin-right: 100px;
+}
+
+/* Optional Global Anchor Tag */
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 30px;
+    text-align: left;
+}
+
+.textflow {
+    opacity: 0;
+    transform: translateX(40px);
+    animation: fade 2s ease-out forwards;
+  }
+  
+  @keyframes fade {
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }

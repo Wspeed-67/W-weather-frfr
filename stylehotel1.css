@@ -1,0 +1,285 @@
+input{
+    height:50px;
+    width:40vw;
+    border-radius: 50px;
+}
+
+
+html, body {
+    height:1000px;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(245, 245, 248);
+}
+.background{
+    filter: blur(8px);
+}
+.content{
+    margin-left: 100px;
+    margin-top: 100px;
+
+}
+button{
+    font-size: 18px; /* Adjusts text size */
+    font-family: 'Yu Gothic', sans-serif; /* Changes the font */
+    
+    width:20vw;
+    height:50px;
+    color: black;
+
+    border-radius: 50px;
+    background-color: rgb(253, 253, 254);
+
+}
+img{
+    border-radius: 50px;
+    width: 40vw;
+
+
+}
+.block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+form{
+    margin-left: 50px
+}
+button:hover{
+    font-size: 18px; /* Adjusts text size */
+    font-family: 'Yu Gothic', sans-serif; /* Changes the font */
+    
+    width:20vw;
+    height:50px;
+    color: rgb(255, 255, 255);
+
+    border-radius: 50px;
+    background-color: rgb(0, 0, 0);
+
+}
+.menu a{
+    font-weight: 10px;
+    font-family: Helvetica, sans-serif;
+    font-size: 15px;
+    color:rgb(255, 255, 255);
+    text-align: center;
+    justify-items: center;
+    align-items: center;
+    text-decoration: none;
+}
+.menu ul li {
+    display: flex;
+    align-items: center;
+}
+.menu ul li i {
+    font-size: 18px; 
+    position: relative;
+    top: 5px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    margin-top: 10px;
+    text-align: left;
+    font-size: 30px;
+}
+
+.menu li{
+    width:25vw;
+    height:50px;
+    display: flex;
+        
+    background-color: rgb(0, 0, 0);
+
+    justify-content: center;
+
+}
+.menu li:hover{
+    background-color: rgb(255, 255, 255);
+    a{
+    color:black
+}
+
+}
+.menu ul {
+    right:0;
+    width: 100vw;
+    display: flex;
+justify-content: center;
+    align-items: center;
+list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+.main {
+    display: flex;
+    justify-content: center;   /* center horizontally */
+    align-items: center;
+    gap: 10vw;
+    padding-top: 50px;
+    flex-wrap: wrap;           /* helps on smaller screens */
+    width: 100%;               /* full width */
+  }
+.main img {
+  
+    
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+    border-radius: 50px;
+    opacity: 0;
+    transform: translateX(40px);
+    animation: fade 2s ease-out forwards;
+  }
+  
+  @keyframes fade {
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+.intro{
+    margin-top:100px;
+    margin-left:10vw;
+    margin-right:10vw;
+    border-radius: 40px;
+    height:80vw;
+    width:70vw;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+    background-color: rgb(255, 255, 255);
+}
+
+.main h1{
+    text-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+}
+
+.header{
+    top:0;
+    background-image: url(https://media.vov.vn/sites/default/files/styles/large/public/2024-03/1614px-kodaki_fuji_frm_shojinko_refurb.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center 30%;
+    height:150px;
+    width:100vw;
+    display: flex;
+    justify-items: center;
+    
+    
+}
+.header i{
+    font-size: 100px;
+    padding-left: 1vw;
+  
+    padding-top: 20px
+    
+}
+.header h2{
+    padding-top: 50px;
+    padding-left: 1vw;
+    font-size: 20px;
+    font-family:Arial, Helvetica, sans-serif
+
+}
+
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-top: 500px;
+    top:0;
+    background-color: rgb(0, 0, 0);
+    height:13vw;
+    width:100vw;
+   
+}
+
+.footer h2{
+    font-size: 20px;
+
+
+    color: rgb(255, 255, 255)
+
+   
+}
+
+.footer h4{
+
+    color: rgb(255, 255, 255)
+
+   
+}
+
+.footer a{
+
+    color: rgb(255, 255, 255)
+
+   
+}
+
+.footerparagraph{
+    margin-right:100px;
+
+}
+.wrapper {
+    flex: 1;
+}
+
+
+.main h1{
+    font-size: 60px;
+    font-family: 'Yu Gothic', 'Meiryo', 'Noto Sans JP', sans-serif;    
+}
+.main h2{
+    font-size: 40px;
+    font-family: 'Yu Gothic', 'Meiryo', 'Noto Sans JP', sans-serif;    
+}
+input[type="number"] {
+    width: 100px;
+    padding: 5px;
+    font-size: 16px;
+  }
+.main img{
+    border-radius: 50px;
+    width: 700px;
+    height: 700px;
+    object-fit: cover
+
+}
+.intro h1 {
+    padding: 4vw;  /* Padding in vw */
+    font-family: 'Yu Gothic', 'Meiryo', 'Noto Sans JP', sans-serif;
+}
+
+.intro h2 {
+    padding: 2vw 15vw 1vw 2vw;  /* Padding in vw */
+    font-family: 'Yu Gothic', 'Meiryo', 'Noto Sans JP', sans-serif;
+}
+
+.intro h3 {
+    padding: 2vw 15vw 1vw 2vw;  /* Padding in vw */
+    font-family: 'Yu Gothic', 'Meiryo', 'Noto Sans JP', sans-serif;
+}
+
+.intro p {
+    padding: 2vw 15vw 1vw 2vw;  /* Padding in vw */
+    font-family: 'Yu Gothic', 'Meiryo', 'Noto Sans JP', sans-serif;
+}
+
+.intro h4 {
+    padding: 2vw 15vw 1vw 2vw;  /* Padding in vw */
+    font-family: 'Yu Gothic', 'Meiryo', 'Noto Sans JP', sans-serif;
+}
+
+.textflow {
+    opacity: 0;
+    transform: translateX(40px);
+    animation: fade 2s ease-out forwards;
+  }
+  
+  @keyframes fade {
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
